@@ -1,0 +1,2 @@
+Salam, dünya!
+Bu, Git kursunun süni layihəsidir.
