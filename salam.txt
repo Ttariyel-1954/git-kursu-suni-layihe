@@ -1,2 +1,3 @@
 Salam, dünya!
 Bu, Git kursunun süni layihəsidir.
+Bu sətir feature budağında əlavə olundu.
